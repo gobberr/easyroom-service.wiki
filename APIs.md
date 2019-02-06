@@ -1,4 +1,4 @@
-## APIs documentation:
+## APIs list
 
 | type | resource      | description                       |
 |:--------------|:--------------|:----------------------------------|
